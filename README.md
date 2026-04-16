@@ -26,10 +26,11 @@ CODEX @ TRACK v4.5 - Secure Crypto & Forensic Suite
 ​Install them via terminal/command prompt:
 
 
-pkg install Python(for termux)
+pkg install Python (for termux)
 
 pip install cryptography colorama
 
+git clone https://github.com/trackbeatz/Encoder.git
 3. Setup
 
 4. 
